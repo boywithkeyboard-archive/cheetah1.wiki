@@ -1,13 +1,13 @@
 ### Concept
 
-- #### [Philosophy]()
-- #### [Performance]()
+- [Philosophy]()
+- [Performance]()
 
 ### Setup
 
-- #### [Deno]()
-- #### [Node.js]()
+- [Deno]()
+- [Node.js]()
 
 ### Usage
 
-- #### [Validator]()
+- [Validator]()
